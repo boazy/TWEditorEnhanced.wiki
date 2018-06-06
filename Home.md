@@ -1,2 +1,2 @@
 Welcome to the TWEditorEnhanced wiki!
-To build TWEE, download Gradle version 2.2.1 from gradle.org, navigate to the project's directory, and run the command `gradle build` using the Gradle 2.2.1 binary. It may be necessary to edit `Main.java` to set the correct full path to your *Witcher* directory.
+To build TWEE, download Gradle version 2.2.1 from http://gradle.org, navigate to the project's directory, and run the command `gradle build` using the Gradle 2.2.1 binary. It may be necessary to edit `Main.java` to set the correct full path to your *Witcher* directory.
